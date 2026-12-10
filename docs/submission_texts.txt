@@ -1,0 +1,13 @@
+SUMMARY
+Four agents in one BAND room do a solo clinic director's weekly admin: notices, complaint triage, a rota with absence cover, a reorder list. The reviewer recomputes every output and sends failures back; a watcher audits each PASS. The human only approves. Data is fictional.
+
+DETAIL
+Dark Clinic Desk is a four-seat factory in one BAND room for a solo clinic director's repetitive weekly admin. A planner splits the week into tasks. Worker A writes patient notices and triages complaints. Worker B builds the staff rota, plans cover for an absence and computes the reorder list. A reviewer checks every output and sends failures back until it passes. The human posts one kickoff message and, at the end, approves.
+
+Technical application: seats hand off only by @mention in a BAND room, share files in one working folder, and follow per-seat mandates and JSON contracts. The reviewer runs deterministic checks that recompute coverage, leave conflicts, work-day limits and reorder quantities from the inputs, so it never relies on a worker's own claim. Every failed check carries evidence and a fix instruction, so rework needs no human explanation. A watcher re-audits every PASS, rejects stale reviews by sha256 and stops after three rounds, repeated identical failures or a timeout.
+
+Originality: the dark-factory pattern applied to clinic operations rather than code, with a reviewer built to refuse and an audit that catches a false PASS.
+
+Business value: the pain is a weekly manual routine with a clear approval point. Time saved is not measured yet and will be reported only from logs, never estimated.
+
+Presentation: a five-minute captioned video of a real room run, a one-page mandate that a non-engineer can read, and a replay page. All data is fictional.

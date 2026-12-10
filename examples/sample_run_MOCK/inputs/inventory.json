@@ -1,0 +1,10 @@
+{
+  "_note": "FICTIONAL. 재고 < 발주점이면 발주. 수량 = ceil((목표-재고)/묶음)*묶음. I-04는 재고 == 발주점(발주 안 함)인 경계 사례.",
+  "items": [
+    {"item_id": "I-01", "name": "멸균 거즈", "stock": 40, "reorder_point": 60, "target": 200, "pack_size": 50},
+    {"item_id": "I-02", "name": "일회용 장갑(M)", "stock": 300, "reorder_point": 200, "target": 800, "pack_size": 100},
+    {"item_id": "I-03", "name": "쿨링 젤", "stock": 3, "reorder_point": 5, "target": 20, "pack_size": 6},
+    {"item_id": "I-04", "name": "시술 부위 소독 솜", "stock": 80, "reorder_point": 80, "target": 300, "pack_size": 40},
+    {"item_id": "I-05", "name": "일회용 시술 시트", "stock": 25, "reorder_point": 30, "target": 120, "pack_size": 25}
+  ]
+}

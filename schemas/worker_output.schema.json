@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Worker output: round_N/worker_a.json | worker_b.json (always the COMPLETE task set of that worker)",
+  "type": "object",
+  "required": ["seat", "round", "status", "outputs"],
+  "properties": {
+    "seat": {"type": "string", "enum": ["worker_a", "worker_b"]},
+    "round": {"type": "integer"},
+    "status": {"type": "string", "enum": ["DONE", "BLOCKED"]},
+    "blocked_reason": {"type": "string"},
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["task_id", "kind"],
+        "properties": {
+          "task_id": {"type": "string", "pattern": "^T\\d+$"},
+          "kind": {"type": "string", "enum": ["notice", "complaint_triage", "schedule", "substitute_plan", "inventory_check"]},
+          "text": {"type": "string"},
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["complaint_id", "category", "severity", "escalate_to_human", "draft_reply"],
+              "properties": {
+                "complaint_id": {"type": "string"},
+                "category": {"type": "string", "enum": ["예약", "비용", "시술결과", "응대", "기타"]},
+                "severity": {"type": "string", "enum": ["low", "mid", "high"]},
+                "escalate_to_human": {"type": "boolean"},
+                "draft_reply": {"type": "string", "maxLength": 300}
+              }
+            }
+          },
+          "assignments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["date", "staff_id"],
+              "properties": {"date": {"type": "string"}, "staff_id": {"type": "string"}}
+            }
+          },
+          "substitutions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["date", "absent_staff_id", "replacement_staff_id"],
+              "properties": {
+                "date": {"type": "string"},
+                "absent_staff_id": {"type": "string"},
+                "replacement_staff_id": {"type": "string"}
+              }
+            }
+          },
+          "reorder": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["item_id", "order_qty"],
+              "properties": {"item_id": {"type": "string"}, "order_qty": {"type": "integer"}}
+            }
+          }
+        }
+      }
+    }
+  }
+}

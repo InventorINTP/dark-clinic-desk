@@ -1,0 +1,106 @@
+{
+  "seat": "worker_b",
+  "round": 1,
+  "status": "DONE",
+  "outputs": [
+    {
+      "task_id": "T4",
+      "kind": "schedule",
+      "assignments": [
+        {
+          "date": "2026-12-28",
+          "staff_id": "S2"
+        },
+        {
+          "date": "2026-12-28",
+          "staff_id": "S1"
+        },
+        {
+          "date": "2026-12-28",
+          "staff_id": "S3"
+        },
+        {
+          "date": "2026-12-29",
+          "staff_id": "S5"
+        },
+        {
+          "date": "2026-12-29",
+          "staff_id": "S4"
+        },
+        {
+          "date": "2026-12-29",
+          "staff_id": "S6"
+        },
+        {
+          "date": "2026-12-30",
+          "staff_id": "S2"
+        },
+        {
+          "date": "2026-12-30",
+          "staff_id": "S1"
+        },
+        {
+          "date": "2026-12-30",
+          "staff_id": "S4"
+        },
+        {
+          "date": "2026-12-31",
+          "staff_id": "S3"
+        },
+        {
+          "date": "2026-12-31",
+          "staff_id": "S5"
+        },
+        {
+          "date": "2026-12-31",
+          "staff_id": "S6"
+        },
+        {
+          "date": "2027-01-02",
+          "staff_id": "S2"
+        },
+        {
+          "date": "2027-01-02",
+          "staff_id": "S1"
+        },
+        {
+          "date": "2027-01-02",
+          "staff_id": "S3"
+        },
+        {
+          "date": "2026-12-30",
+          "staff_id": "S3"
+        }
+      ]
+    },
+    {
+      "task_id": "T5",
+      "kind": "substitute_plan",
+      "substitutions": [
+        {
+          "date": "2026-12-29",
+          "absent_staff_id": "S5",
+          "replacement_staff_id": "S2"
+        }
+      ]
+    },
+    {
+      "task_id": "T6",
+      "kind": "inventory_check",
+      "reorder": [
+        {
+          "item_id": "I-01",
+          "order_qty": 200
+        },
+        {
+          "item_id": "I-03",
+          "order_qty": 18
+        },
+        {
+          "item_id": "I-05",
+          "order_qty": 100
+        }
+      ]
+    }
+  ]
+}

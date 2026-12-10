@@ -1,0 +1,58 @@
+{
+  "seat": "worker_a",
+  "round": 1,
+  "status": "DONE",
+  "outputs": [
+    {
+      "task_id": "T1",
+      "kind": "notice",
+      "text": "안녕하세요, {{지점명}}입니다. 12월 31일(목) 오후 휴진, 1월 1일(금) 신정 휴진, 1월 2일(토) 정상 진료. 문의는 {{대표번호}}로 부탁드립니다. 감사합니다. 제모 효과 100% 보장!"
+    },
+    {
+      "task_id": "T2",
+      "kind": "notice",
+      "text": "안녕하세요, {{지점명}}입니다. 재진 예약은 담당 의료진이 안내한 간격에 맞춰 잡아 주세요, 예약 변경은 전날까지 가능합니다. 문의는 {{대표번호}}로 부탁드립니다. 감사합니다."
+    },
+    {
+      "task_id": "T3",
+      "kind": "complaint_triage",
+      "items": [
+        {
+          "complaint_id": "C-01",
+          "category": "응대",
+          "severity": "low",
+          "escalate_to_human": false,
+          "draft_reply": "소중한 의견 감사합니다. 말씀해 주신 내용을 확인한 뒤 안내드리겠습니다."
+        },
+        {
+          "complaint_id": "C-02",
+          "category": "예약",
+          "severity": "low",
+          "escalate_to_human": false,
+          "draft_reply": "소중한 의견 감사합니다. 말씀해 주신 내용을 확인한 뒤 안내드리겠습니다."
+        },
+        {
+          "complaint_id": "C-03",
+          "category": "시술결과",
+          "severity": "mid",
+          "escalate_to_human": true,
+          "draft_reply": "불편과 걱정을 드려 죄송합니다. 담당 의료진이 내용을 확인한 뒤 직접 안내드리겠습니다."
+        },
+        {
+          "complaint_id": "C-04",
+          "category": "비용",
+          "severity": "high",
+          "escalate_to_human": true,
+          "draft_reply": "불편과 걱정을 드려 죄송합니다. 담당 의료진이 내용을 확인한 뒤 직접 안내드리겠습니다."
+        },
+        {
+          "complaint_id": "C-05",
+          "category": "예약",
+          "severity": "low",
+          "escalate_to_human": false,
+          "draft_reply": "소중한 의견 감사합니다. 말씀해 주신 내용을 확인한 뒤 안내드리겠습니다."
+        }
+      ]
+    }
+  ]
+}

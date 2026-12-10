@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "One line of runs/<run_id>/log.jsonl",
+  "type": "object",
+  "required": ["ts", "run_id", "round", "seat", "event", "note"],
+  "properties": {
+    "ts": {"type": "string"},
+    "run_id": {"type": "string"},
+    "round": {"type": "integer"},
+    "seat": {"type": "string", "enum": ["orchestrator", "planner", "worker_a", "worker_b", "reviewer", "human"]},
+    "event": {
+      "type": "string",
+      "enum": ["init", "plan", "submit", "verdict", "rework", "audit_ok", "audit_reject", "escalate", "ready", "approve", "schema_invalid", "timeout"]
+    },
+    "task_id": {"type": ["string", "null"]},
+    "note": {"type": "string"},
+    "ref": {"type": ["string", "null"]}
+  }
+}

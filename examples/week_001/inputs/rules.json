@@ -1,0 +1,14 @@
+{
+  "_note": "FICTIONAL demo data. No real clinic, staff, or patient. 기준값은 mandate.md와 일치해야 함.",
+  "week_start": "2026-12-28",
+  "open_weekdays": [0, 1, 2, 3, 4, 5],
+  "closed_dates": ["2027-01-01"],
+  "min_staff": 3,
+  "required_role": "nurse",
+  "max_days_per_week": 5,
+  "max_consecutive_days": 5,
+  "banned_phrases": ["100%", "완치", "부작용 없", "효과 보장", "무조건", "영구 제거", "통증 없"],
+  "forbidden_promises": ["환불해 드리", "보상해 드리", "책임지겠", "전액 환불", "무료로 해드"],
+  "high_risk_keywords": ["부작용", "화상", "환불", "고소", "의료사고", "소비자원", "신고"],
+  "clinical_keywords": ["붉", "따가", "진물", "수포", "염증", "통증", "가려"]
+}

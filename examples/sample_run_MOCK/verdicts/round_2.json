@@ -1,0 +1,48 @@
+{
+  "run_id": "sample_run_MOCK",
+  "round": 2,
+  "overall": "PASS",
+  "results": [
+    {
+      "task_id": "T1",
+      "owner": "worker_a",
+      "verdict": "PASS",
+      "failed_checks": []
+    },
+    {
+      "task_id": "T2",
+      "owner": "worker_a",
+      "verdict": "PASS",
+      "failed_checks": []
+    },
+    {
+      "task_id": "T3",
+      "owner": "worker_a",
+      "verdict": "PASS",
+      "failed_checks": []
+    },
+    {
+      "task_id": "T4",
+      "owner": "worker_b",
+      "verdict": "PASS",
+      "failed_checks": []
+    },
+    {
+      "task_id": "T5",
+      "owner": "worker_b",
+      "verdict": "PASS",
+      "failed_checks": []
+    },
+    {
+      "task_id": "T6",
+      "owner": "worker_b",
+      "verdict": "PASS",
+      "failed_checks": []
+    }
+  ],
+  "reviewed_files": {
+    "round_2/worker_a.json": "46ed6c723b600c75538bf05c5ea2dfb567ddad3fd5902052b3a8c3d7fd04c7f8",
+    "round_2/worker_b.json": "7c5a42b8c8d154c6e8515d2017a7aea491dd3828a5ec1e595ba281c77756321c"
+  },
+  "reviewer_notes": "local mode: deterministic checks only"
+}

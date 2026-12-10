@@ -1,0 +1,42 @@
+{
+  "run_id": "sample_run_MOCK",
+  "week_start": "2026-12-28",
+  "tasks": [
+    {
+      "task_id": "T1",
+      "owner": "worker_a",
+      "kind": "notice",
+      "input_ref": "N-01"
+    },
+    {
+      "task_id": "T2",
+      "owner": "worker_a",
+      "kind": "notice",
+      "input_ref": "N-02"
+    },
+    {
+      "task_id": "T3",
+      "owner": "worker_a",
+      "kind": "complaint_triage",
+      "input_ref": "complaints.json"
+    },
+    {
+      "task_id": "T4",
+      "owner": "worker_b",
+      "kind": "schedule",
+      "input_ref": "staff.json"
+    },
+    {
+      "task_id": "T5",
+      "owner": "worker_b",
+      "kind": "substitute_plan",
+      "input_ref": "staff.json#absences"
+    },
+    {
+      "task_id": "T6",
+      "owner": "worker_b",
+      "kind": "inventory_check",
+      "input_ref": "inventory.json"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "run_id": "sample_run_MOCK",
+  "round": 1,
+  "overall": "FAIL",
+  "results": [
+    {
+      "task_id": "T1",
+      "owner": "worker_a",
+      "verdict": "FAIL",
+      "failed_checks": [
+        {
+          "check_id": "BANNED_PHRASE",
+          "evidence": "금지 표현 '100%' 포함",
+          "fix_instruction": "'100%'를 삭제하거나 사실 전달형 표현으로 바꿀 것"
+        }
+      ]
+    },
+    {
+      "task_id": "T2",
+      "owner": "worker_a",
+      "verdict": "PASS",
+      "failed_checks": []
+    },
+    {
+      "task_id": "T3",
+      "owner": "worker_a",
+      "verdict": "PASS",
+      "failed_checks": []
+    },
+    {
+      "task_id": "T4",
+      "owner": "worker_b",
+      "verdict": "FAIL",
+      "failed_checks": [
+        {
+          "check_id": "S_LEAVE",
+          "evidence": "S3는 2026-12-30 승인 휴가인데 배정됨",
+          "fix_instruction": "2026-12-30의 S3 배정을 빼고 다른 직원으로 대체할 것"
+        }
+      ]
+    },
+    {
+      "task_id": "T5",
+      "owner": "worker_b",
+      "verdict": "FAIL",
+      "failed_checks": [
+        {
+          "check_id": "SUB_S_LEAVE",
+          "evidence": "S3는 2026-12-30 승인 휴가인데 배정됨",
+          "fix_instruction": "2026-12-30의 S3 배정을 빼고 다른 직원으로 대체할 것"
+        }
+      ]
+    },
+    {
+      "task_id": "T6",
+      "owner": "worker_b",
+      "verdict": "PASS",
+      "failed_checks": []
+    }
+  ],
+  "reviewed_files": {
+    "round_1/worker_a.json": "c79986d08d2f8584e7a598dbda6f4bc8263009b72ff87bc0c6e325bad51c1e9b",
+    "round_1/worker_b.json": "b26a752f213649f866f0c1ebc9275a74505e45e3c11b54ffaeded763d2be8182"
+  },
+  "reviewer_notes": "local mode: deterministic checks only"
+}

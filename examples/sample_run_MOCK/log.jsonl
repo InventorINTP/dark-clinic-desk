@@ -1,0 +1,13 @@
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 0, "seat": "orchestrator", "event": "init", "task_id": null, "note": "mode=mock max_rounds=3", "ref": null}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 0, "seat": "planner", "event": "plan", "task_id": null, "note": "6 tasks", "ref": "plan.json"}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 1, "seat": "worker_a", "event": "submit", "task_id": null, "note": "3 outputs", "ref": "round_1/worker_a.json"}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 1, "seat": "worker_b", "event": "submit", "task_id": null, "note": "3 outputs", "ref": "round_1/worker_b.json"}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 1, "seat": "reviewer", "event": "verdict", "task_id": null, "note": "FAIL", "ref": "verdicts/round_1.json"}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 1, "seat": "reviewer", "event": "rework", "task_id": "T1", "note": "BANNED_PHRASE", "ref": null}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 1, "seat": "reviewer", "event": "rework", "task_id": "T4", "note": "S_LEAVE", "ref": null}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 1, "seat": "reviewer", "event": "rework", "task_id": "T5", "note": "SUB_S_LEAVE", "ref": null}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 2, "seat": "worker_a", "event": "submit", "task_id": null, "note": "3 outputs", "ref": "round_2/worker_a.json"}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 2, "seat": "worker_b", "event": "submit", "task_id": null, "note": "3 outputs", "ref": "round_2/worker_b.json"}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 2, "seat": "reviewer", "event": "verdict", "task_id": null, "note": "PASS", "ref": "verdicts/round_2.json"}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 2, "seat": "orchestrator", "event": "audit_ok", "task_id": null, "note": "audit ok", "ref": null}
+{"ts": "2026-12-10T07:16:03+00:00", "run_id": "sample_run_MOCK", "round": 2, "seat": "orchestrator", "event": "ready", "task_id": null, "note": "audit ok", "ref": null}

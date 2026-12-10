@@ -1,0 +1,9 @@
+runs/
+out/
+__pycache__/
+*.pyc
+agent_config.yaml
+.env
+*.mp4
+*.webm
+.venv/

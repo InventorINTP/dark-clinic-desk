@@ -1,0 +1,17 @@
+{
+  "_note": "FICTIONAL. 직원은 ID만 사용(실명 없음).",
+  "staff": [
+    {"staff_id": "S1", "role": "coordinator", "leave_dates": []},
+    {"staff_id": "S2", "role": "nurse", "leave_dates": []},
+    {"staff_id": "S3", "role": "nurse", "leave_dates": ["2026-12-30"]},
+    {"staff_id": "S4", "role": "assistant", "leave_dates": []},
+    {"staff_id": "S5", "role": "nurse", "leave_dates": []},
+    {"staff_id": "S6", "role": "assistant", "leave_dates": []}
+  ],
+  "pinned_shifts": [
+    {"date": "2026-12-29", "staff_id": "S5"}
+  ],
+  "absences": [
+    {"date": "2026-12-29", "staff_id": "S5"}
+  ]
+}

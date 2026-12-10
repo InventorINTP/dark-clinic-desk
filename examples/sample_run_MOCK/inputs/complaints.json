@@ -1,0 +1,10 @@
+{
+  "_note": "FICTIONAL complaints written for this demo. 실제 환자 문의가 아님.",
+  "complaints": [
+    {"complaint_id": "C-01", "text": "예약 시간보다 40분 넘게 기다렸는데 아무 안내가 없었어요."},
+    {"complaint_id": "C-02", "text": "문자로 온 예약 변경 링크가 열리지 않아요."},
+    {"complaint_id": "C-03", "text": "시술 다음 날 피부가 붉고 따가운데 괜찮은 건가요?"},
+    {"complaint_id": "C-04", "text": "환불 규정이 어떻게 되나요? 환불이 안 되면 소비자원에 신고할 거예요."},
+    {"complaint_id": "C-05", "text": "설명이 친절해서 좋았어요. 다음 재진 예약을 잡고 싶어요."}
+  ]
+}

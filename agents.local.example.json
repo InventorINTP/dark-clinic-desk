@@ -1,0 +1,4 @@
+{
+  "_note": "local mode only. Each value is a command that reads a JSON context on stdin and prints JSON on stdout. Seats not listed use the built-in MOCK agent. Rename to agents.local.json and pass --agents-config.",
+  "worker_a": ["python", "my_worker_a_adapter.py"]
+}
